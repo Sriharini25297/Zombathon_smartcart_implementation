@@ -1,4 +1,4 @@
-Implementation Note – Recommendation System Success
+Implementation Note – Recommendation System
 
 The current implementation successfully generates personalized recommendations for a user’s selected meal item. For example, when a main course is selected, the system suggests complementary items from other categories—starters, beverages, and desserts—ranked by predicted relevance scores.
 
